@@ -1,0 +1,291 @@
+/* =========================================
+   BBSA Global Styles
+========================================= */
+
+/* Logo Badge */
+/* Logo Badge - Perfect White Circle */
+/* Perfect Circle Logo Wrapper */
+/* Perfect Circle Logo Wrapper - Increased to 95px */
+.bbsa-logo-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 95px !important;
+    height: 95px !important;
+    background-color: #ffffff;
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.bbsa-logo-circle img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+}
+
+/* BBSA Full Name Text Formatting */
+.bbsa-brand-text {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff !important;
+    line-height: 1.2;
+    letter-spacing: 0.5px;
+}
+
+/* BBSA Full Name Text Formatting */
+.bbsa-brand-text {
+    font-size: 18px; 
+    font-weight: 700;
+    color: #ffffff !important;
+    line-height: 1.3;
+    letter-spacing: 0.5px;
+    margin-left: 24px; /* This creates the perfect gap between the logo and text */
+}
+
+/* Fallback: Ensure text turns dark when the sticky navbar turns white on scroll */
+.is-sticky .bbsa-brand-text, 
+.shrink .bbsa-brand-text,
+.site-navbar.scrolled .bbsa-brand-text {
+    color: #222222 !important;
+}
+
+/* Fallback: Ensure text turns dark when the sticky navbar turns white on scroll */
+.is-sticky .bbsa-brand-text, 
+.shrink .bbsa-brand-text,
+.site-navbar.scrolled .bbsa-brand-text {
+    color: #222222 !important;
+}
+/* Main Navigation Menu */
+.bbsa-custom-nav > li > a {
+    font-size: 17px !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.5px;
+}
+
+/* Dropdown Menu Items */
+.bbsa-custom-nav .dropdown > li > a {
+    font-size: 15px !important;
+}
+
+/* Remove default blue overlay from page banners */
+.section-top:before {
+    display: none !important;
+}
+
+/* --- BBSA Custom Team Cards --- */
+.bbsa-team-card {
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border-bottom: 4px solid transparent;
+}
+
+.bbsa-team-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    border-bottom: 4px solid #333; /* Adds a solid ground line on hover */
+}
+
+.team-img-wrapper {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Forces all images into a perfect 1:1 square regardless of original size */
+.team-img-wrapper img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+/* Image Zoom on Hover */
+.bbsa-team-card:hover .team-img-wrapper img {
+    transform: scale(1.08);
+}
+
+/* Text Formatting */
+.team-info {
+    padding: 20px 15px;
+    background: #fff;
+    position: relative;
+    z-index: 2;
+}
+
+/* Tier 1 Specifics */
+.premium-card .team-info h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #222;
+}
+.premium-card .team-info .designation {
+    font-size: 1rem;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Tier 2 & 3 Specifics */
+.standard-card .team-info h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+}
+.standard-card .team-info .designation {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* Optional Overlay (Appears on Tier 1 Hover) */
+.team-overlay {
+    position: absolute;
+    bottom: -50px;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 12px;
+    text-align: center;
+    transition: bottom 0.4s ease, opacity 0.4s ease;
+    opacity: 0;
+}
+.team-overlay a {
+    color: #fff;
+    font-size: 1.2rem;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+.team-overlay a:hover {
+    color: #ccc;
+}
+.premium-card:hover .team-overlay {
+    bottom: 0;
+    opacity: 1;
+}
+
+/* portfolio page style start */
+/* --- BBSA Staggered Event Layout --- */
+.event-featured-img {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.event-featured-img img {
+    width: 100%;
+    transition: transform 0.6s ease;
+}
+
+.event-featured-img:hover img {
+    transform: scale(1.05);
+}
+
+.featured-date-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: #333;
+    color: #fff;
+    padding: 8px 18px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    border-radius: 30px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Solid Button for Modals */
+.btn-bbsa-solid {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #333;
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-bbsa-solid:hover {
+    background: #555;
+    color: #fff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Modal Customizations */
+.modal-content {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+.modal-body ul li {
+    margin-bottom: 10px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Contact us page style start */
+/* --- BBSA Contact Page Styles --- */
+.bbsa-contact-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+.bbsa-contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1) !important;
+    border-bottom: 3px solid #333;
+}
+
+.contact-icon i {
+    transition: transform 0.3s ease;
+}
+
+.bbsa-contact-card:hover .contact-icon i {
+    transform: scale(1.15);
+}
+
+/* Modern Form Inputs */
+.bbsa-input {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 12px 15px;
+    background-color: #fcfcfc;
+    transition: all 0.3s ease;
+    box-shadow: none;
+}
+
+.bbsa-input:focus {
+    background-color: #fff;
+    border-color: #333;
+    box-shadow: 0 0 0 0.2rem rgba(51, 51, 51, 0.1);
+    outline: none;
+}
+
+/* Solid Send Button */
+.btn-bbsa-solid {
+    background: #333;
+    color: #fff;
+    border: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.btn-bbsa-solid:hover {
+    background: #111;
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
